@@ -87,9 +87,15 @@ The analysis considered:
 - Parent-child process relationships.
 - File creation patterns.
 
-Process identifiers, including ProcessGuid and ParentProcessGuid, supported correlation between related events.
+Process identifiers, including `ProcessGuid` and `ParentProcessGuid`, supported correlation between related events.
 
 This approach demonstrated why executable names alone are insufficient for determining whether a process is legitimate or malicious.
+
+**Evidence E01 — Suspicious Executable Creation Analysis**
+
+![Sysmon file creation analysis in Splunk](evidence/E01-conti-sysmon-suspicious-executable-creation.png)
+
+*Sysmon file creation events investigated using SPL to examine executable locations and responsible processes. Solution-specific information has been redacted.*
 
 ### 3. Account and Privilege Investigation
 
@@ -99,6 +105,12 @@ The investigation examined the relationship between command execution, account c
 
 Correlating these sources helped distinguish observed command execution from confirmed changes to Windows security configuration.
 
+**Evidence E06 — Privileged Group Membership Analysis**
+
+![Windows security group membership analysis in Splunk](evidence/E06-conti-windows-security-privileged-group-membership.png)
+
+*Windows Security Event ID 4732 investigation using SPL field extraction and tabular analysis. Laboratory-specific results have been redacted.*
+
 ### 4. Process Injection Investigation
 
 Remote thread creation events were examined to identify potentially suspicious interactions between Windows processes.
@@ -106,6 +118,12 @@ Remote thread creation events were examined to identify potentially suspicious i
 The analysis considered source processes, destination processes and available execution context.
 
 Remote thread activity was treated as an indicator requiring further investigation rather than definitive proof of successful code injection or credential theft.
+
+**Evidence E09 — Remote Thread Activity Analysis**
+
+![Sysmon remote thread activity analysis in Splunk](evidence/E09-conti-sysmon-remote-thread-activity.png)
+
+*Investigation of Sysmon Event ID 8 using SPL to examine remote thread creation and relationships between Windows processes. Solution-specific results have been redacted.*
 
 ### 5. Web Server Investigation
 
@@ -151,6 +169,7 @@ Recommended security controls include:
 - Investigated ransomware-related behaviour and suspicious process activity.
 - Identified relevant detection and mitigation opportunities.
 - Documented ten technical evidence records for private study.
+- Included three selected and sanitised screenshots to demonstrate practical Splunk investigation.
 
 ## Connection to Detection Engineering
 
@@ -173,6 +192,7 @@ This progression connects incident investigation with the practical development 
 - The available web server logs did not establish the contents of every HTTP request.
 - Individual vulnerability exploitation could not be independently confirmed.
 - No live containment or remediation actions were performed.
+- Public evidence has been sanitised and does not include complete investigation results.
 
 ## Lessons Learned
 
@@ -187,7 +207,11 @@ This progression connects incident investigation with the practical development 
 
 This case study documents the investigation methodology, technical competencies and learning outcomes.
 
-Challenge answers, solution-specific queries, credentials, indicators and detailed screenshots have been intentionally omitted to respect the training platform's content and disclosure policies.
+Three selected and sanitised screenshots are included to demonstrate practical investigation using Splunk Enterprise.
+
+Challenge answers, credentials and solution-specific information have been intentionally omitted to respect the training platform's content and disclosure policies.
+
+The original evidence and detailed investigation records are retained in private documentation.
 
 ## References
 
