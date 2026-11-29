@@ -13,7 +13,9 @@ My aim is to document what I did, explain the results and keep a record of what 
 - Practise reconnaissance, enumeration and vulnerability analysis.
 - Learn how security weaknesses can be identified in authorised environments.
 - Develop digital forensics and incident investigation skills.
-- Document commands, findings and lessons learned clearly.
+- Gain practical experience with SIEM platforms and security event analysis.
+- Understand the relationship between threat investigation, detection and mitigation.
+- Document methodology, findings and lessons learned clearly.
 
 ## Published Labs
 
@@ -23,6 +25,7 @@ My aim is to document what I did, explain the results and keep a record of what 
 |---|---|---|
 | [Pickle Rick](tryhackme/pickle-rick/README.md) | Introductory | Network reconnaissance, web enumeration, command execution and privilege escalation |
 | [OhSINT](tryhackme/ohsint/README.md) | Introductory | OSINT, image metadata analysis, public profile investigation and information exposure |
+| [Conti — Ransomware Investigation](tryhackme/conti/README.md) | Medium | Splunk SIEM, SPL, Windows event correlation, ransomware investigation, suspicious process activity and incident response |
 
 ### Hack The Box
 
@@ -37,27 +40,35 @@ Writeups will be added as they are reviewed and prepared for publication.
 
 ## Lab Documentation
 
-Each published writeup includes, where relevant:
+Each published writeup or case study includes, where relevant:
 
 - Lab overview and objectives.
 - Environment and tools used.
-- Methodology and commands.
+- Investigation methodology.
 - Technical findings and results.
 - Supporting evidence.
 - Security analysis and recommendations.
+- Detection and mitigation opportunities.
+- Investigation limitations.
 - Lessons learned and references.
 
-The structure may vary depending on the type of lab.
+The structure may vary depending on the type of lab and the publication policies of the training platform.
 
 ## Tools and Technologies
 
-| Category | Tools |
+| Category | Tools and Technologies |
 |---|---|
 | Network reconnaissance | Nmap |
 | Web enumeration | Gobuster, Firefox |
 | OSINT and metadata analysis | ExifTool, Google, GitHub, X, WordPress |
 | Linux enumeration | Standard Linux utilities |
 | Privilege escalation analysis | sudo |
+| SIEM and security event analysis | Splunk Enterprise |
+| Security query language | SPL |
+| Windows endpoint telemetry | Sysmon |
+| Windows security event analysis | Windows Event Logs |
+| Web server log analysis | Microsoft IIS Logs |
+| Behavioural threat analysis | MITRE ATT&CK |
 | Memory forensics | Volatility 3, Strings |
 | Forensic image examination | FTK Imager |
 | Windows Registry analysis | Registry Explorer |
@@ -70,13 +81,32 @@ The structure may vary depending on the type of lab.
 
 This section will be expanded as additional labs are published.
 
+## Technical Focus
+
+The practical investigations documented in this repository cover several areas of cybersecurity:
+
+- Network security and service enumeration.
+- Web application security.
+- Linux and Windows security.
+- Open Source Intelligence (OSINT).
+- Digital Forensics and Incident Response (DFIR).
+- Memory forensics.
+- Windows artefact analysis.
+- Security Information and Event Management (SIEM).
+- Security event correlation.
+- Ransomware investigation.
+- Threat intelligence.
+- Behavioural threat analysis.
+
 ## Responsible Practice
 
 All practical activities are carried out in authorised training environments.
 
-Before publishing a writeup, I review the technical documentation, supporting evidence and relevant platform rules.
+Before publishing a writeup or case study, I review the technical documentation, supporting evidence and relevant platform rules.
 
-The writeups are intended to document my practical learning and technical understanding.
+Where necessary, screenshots and investigation details are sanitised to avoid disclosing credentials, challenge answers or restricted information.
+
+The publications are intended to document my practical learning, investigation methodology and technical understanding.
 
 ## Learning Approach
 
@@ -84,13 +114,23 @@ I aim to understand the tools and techniques I use rather than simply completing
 
 For each lab, I document the main steps, explain the results and identify what I learned.
 
-I also try to distinguish between confirmed findings and potential security risks.
+I also distinguish between confirmed findings, potential security risks, unconfirmed hypotheses and investigation limitations.
+
+Where relevant, I use the knowledge gained from practical investigations to inform the development of independent cybersecurity projects and behavioural detections.
 
 ## Future Work
 
-I plan to continue developing my skills through labs covering network security, penetration testing, Linux and Windows systems, digital forensics and incident response.
+I plan to continue developing my skills through practical labs covering:
 
-New writeups will be added gradually as they are reviewed and prepared for publication.
+- Network and infrastructure security.
+- Linux and Windows security.
+- Digital forensics and incident response.
+- Security Operations Centre (SOC) investigations.
+- SIEM and threat hunting.
+- Detection engineering.
+- Penetration testing.
+
+New writeups and case studies will be added gradually as they are reviewed and prepared for publication.
 
 ## References
 
