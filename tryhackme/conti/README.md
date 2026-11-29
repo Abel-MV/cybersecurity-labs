@@ -51,6 +51,14 @@ flowchart TD
     E --> F
     F --> G[Security Assessment]
     G --> H[Detection and Mitigation]
+
+    classDef blue fill:#2563eb,stroke:#60a5fa,color:#ffffff;
+    classDef purple fill:#7c3aed,stroke:#a78bfa,color:#ffffff;
+    classDef grey fill:#404040,stroke:#737373,color:#ffffff;
+
+    class B,F blue;
+    class C,D,E purple;
+    class A,G,H grey;
 ```
 
 ### 1. Data Source Discovery
