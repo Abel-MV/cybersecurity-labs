@@ -1,3 +1,4 @@
+
 # Cybersecurity Labs
 
 This repository contains cybersecurity labs I have completed as part of my practical learning and BSc Cyber Security studies.
@@ -37,6 +38,7 @@ Writeups will be added as they are reviewed and prepared for publication.
 |---|---|---|
 | [RedLine — Memory Forensics](cyberdefenders/redline/README.md) | Easy | Windows memory analysis, process investigation, suspicious network activity and threat intelligence |
 | [HireMe — Windows Forensic Investigation](cyberdefenders/hireme/README.md) | Medium | Windows Registry analysis, forensic image integrity, LNK metadata, browser artefacts and email investigation |
+| [Sysinternals — Endpoint Forensics Investigation](cyberdefenders/sysinternals/README.md) | Medium | E01 disk image analysis, Autopsy, deleted file investigation, malware identification, hosts file analysis, reported persistence mechanisms and timeline reconstruction |
 
 ## Lab Documentation
 
@@ -70,14 +72,17 @@ The structure may vary depending on the type of lab and the publication policies
 | Web server log analysis | Microsoft IIS Logs |
 | Behavioural threat analysis | MITRE ATT&CK |
 | Memory forensics | Volatility 3, Strings |
-| Forensic image examination | FTK Imager |
+| Forensic image examination | FTK Imager, Autopsy 4.23.1 |
+| File system forensics | Autopsy |
 | Windows Registry analysis | Registry Explorer |
 | Windows shortcut analysis | LECmd |
-| Browser forensics | Python, SQLite |
+| Browser forensics | Autopsy, Python, SQLite |
 | Email forensics | GoldFynch PST/OST Viewer |
 | Document examination | WinRAR |
-| Evidence integrity | SHA-256, MD5, SHA-1 |
-| Threat intelligence | VirusTotal |
+| Windows command-line analysis | PowerShell |
+| Evidence integrity and file hashing | SHA-256, MD5, SHA-1, PowerShell Get-FileHash |
+| Malware identification and threat intelligence | VirusTotal |
+| Forensic timeline reconstruction | Autopsy |
 
 This section will be expanded as additional labs are published.
 
@@ -91,7 +96,13 @@ The practical investigations documented in this repository cover several areas o
 - Open Source Intelligence (OSINT).
 - Digital Forensics and Incident Response (DFIR).
 - Memory forensics.
+- Endpoint forensics.
+- Forensic disk image examination.
+- File system and deleted file analysis.
 - Windows artefact analysis.
+- Malware identification and behaviour interpretation.
+- Investigation of reported persistence mechanisms.
+- Forensic timeline reconstruction.
 - Security Information and Event Management (SIEM).
 - Security event correlation.
 - Ransomware investigation.
